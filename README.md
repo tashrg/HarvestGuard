@@ -146,7 +146,8 @@ Liam Lein M. Comia
 Natasha Rafaele O. Gallego
 Nicole Reim Madronero
 Niel Joseph M. Samar
-BSc Information Technology
+
+BS Information Technology
 Polytechnic University of the Philippines – San Pedro Campus
 
 📄 LICENSE
