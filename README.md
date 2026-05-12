@@ -140,7 +140,11 @@ User satisfaction metrics: usefulness, functionality, reliability, ease of use
 
 
 👨‍💻 DEVELOPER
-
+Alfredo G. Almirez
+Mykel Cymon T. Bernal
+Liam Lein M. Comia
+Natasha Rafaele O. Gallego
+Nicole Reim Madronero
 Niel Joseph M. Samar
 BSc Information Technology
 Polytechnic University of the Philippines – San Pedro Campus
